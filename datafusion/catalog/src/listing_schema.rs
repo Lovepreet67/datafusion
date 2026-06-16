@@ -68,7 +68,6 @@ impl ListingSchemaProvider {
     /// `factory`: The `TableProviderFactory` to use to instantiate tables for each subfolder
     /// `store`: The `ObjectStore` containing the table data
     /// `format`: The `FileFormat` of the tables
-    /// `has_header`: Indicates whether the created external table has the has_header flag enabled
     pub fn new(
         authority: String,
         path: object_store::path::Path,
